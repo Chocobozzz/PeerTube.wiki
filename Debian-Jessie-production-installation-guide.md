@@ -1,3 +1,5 @@
+Credit: https://github.com/Chocobozzz/PeerTube/issues/33
+
 # Dependencies
 We need to install dependencies:
 
