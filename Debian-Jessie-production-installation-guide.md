@@ -42,6 +42,8 @@ Master branch is for production, develop branch is for... development.
 # Configuration files
 Copy the production configuration file template:
 
+    # cd /home/peertube/PeerTube
+    # su - peertube
     $ cp config/production.yaml.example config/production.yaml
 
 Modify the configuration file:
@@ -55,7 +57,7 @@ Copy the nginx configuration template:
 
 Modify the configuration file:
 
-    # vim /etc/nginx/site-available/peertube
+    # vim /etc/nginx/sites-available/peertube
 
 Active the configuration file:
 
