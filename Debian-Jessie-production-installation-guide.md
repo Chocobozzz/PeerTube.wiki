@@ -3,11 +3,13 @@ Credit: https://github.com/Chocobozzz/PeerTube/issues/33
 # Dependencies
 We need to install dependencies:
 
+    # curl -sS https://dl.yarnpkg.com/debian/pubkey.gpg | sudo apt-key add -
+    # echo "deb https://dl.yarnpkg.com/debian/ stable main" | sudo tee /etc/apt/sources.list.d/yarn.list
     # echo "deb http://ftp.debian.org/debian jessie-backports main" >> /etc/sources.list
     # apt-get update
     # apt-get upgrade -y
     # curl -sL https://deb.nodesource.com/setup_6.x | sudo -E bash -
-    # apt-get install -y nodejs ffmpeg postgresql-9.4 openssl nginx
+    # apt-get install -y nodejs ffmpeg postgresql-9.4 openssl nginx yarn
     # npm install -g npm@3
 
 # Database
