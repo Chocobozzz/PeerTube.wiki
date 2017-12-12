@@ -9,7 +9,7 @@ We need to install dependencies:
     sudo apt-get update
     sudo apt-get dist-upgrade
     curl -sL https://deb.nodesource.com/setup_6.x | sudo -E bash -
-    sudo apt-get install -y nodejs ffmpeg postgresql-9.4 openssl nginx yarn
+    sudo apt-get install -y nodejs ffmpeg postgresql-9.4 openssl nginx yarn g++ make
 
 # Database
 We need to create the database:
