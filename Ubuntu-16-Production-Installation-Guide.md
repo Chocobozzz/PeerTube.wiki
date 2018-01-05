@@ -4,6 +4,7 @@ Credit: https://github.com/Chocobozzz/PeerTube/issues/33
 We need to install dependencies:
 
     curl -sS https://dl.yarnpkg.com/debian/pubkey.gpg | sudo apt-key add -
+    sudo add-apt-repository ppa:jonathonf/ffmpeg-3
     echo "deb https://dl.yarnpkg.com/debian/ stable main" | sudo tee /etc/apt/sources.list.d/yarn.list
     sudo apt-get update
     sudo apt-get dist-upgrade
