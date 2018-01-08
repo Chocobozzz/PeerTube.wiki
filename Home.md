@@ -12,6 +12,7 @@
 
 (for now the REST API is unstable, it will be documented in march 2018)
 
-# Other PeerTube servers if you want to link yours to them
+# Other PeerTube servers 
+_if you want to link yours to them_
 
 - https://video.hispagatos.org
