@@ -8,7 +8,7 @@ We need to install dependencies:
     echo "deb http://ftp.debian.org/debian jessie-backports main" | sudo tee /etc/apt/sources.list.d/jessie-backports.list
     sudo apt-get update
     sudo apt-get dist-upgrade
-    curl -sL https://deb.nodesource.com/setup_6.x | sudo -E bash -
+    curl -sL https://deb.nodesource.com/setup_8.x | sudo -E bash -
     sudo apt-get install -y nodejs ffmpeg postgresql-9.4 openssl nginx yarn g++ make
 
 # Database
