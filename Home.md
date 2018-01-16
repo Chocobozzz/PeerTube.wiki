@@ -1,7 +1,3 @@
-# Production guides
-
-[Debian Jessie](https://github.com/Chocobozzz/PeerTube/wiki/Debian-Jessie-production-installation-guide)
-
 # External Interaction
 
 [Scripting video uploads](https://gist.github.com/anonymous/69a8588d8a4fe6dc630699455d484e5d)
