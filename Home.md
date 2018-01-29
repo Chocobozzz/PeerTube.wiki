@@ -10,3 +10,4 @@ _if you want to link yours to them_
 - https://video.hispagatos.org
 - https://peertube.drycat.fr
 - https://video.tedomum.net
+- https://tube.p2p.legal
