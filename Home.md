@@ -4,10 +4,6 @@
 
 [Scripting automatic mirror of a YouTube channel/playlist](https://git.drycat.fr/rigelk/Peeror/wiki)
 
-# API Usage
-
-(for now the REST API is unstable, it will be documented in march 2018)
-
 # Other PeerTube servers 
 _if you want to link yours to them_
 
