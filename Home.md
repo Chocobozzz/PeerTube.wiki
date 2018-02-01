@@ -12,3 +12,4 @@ _if you want to link yours to them_
 - https://video.tedomum.net
 - https://tube.p2p.legal
 - https://peertube.video
+- https://tube.svnet.fr
