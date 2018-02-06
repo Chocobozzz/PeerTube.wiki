@@ -14,3 +14,4 @@ _if you want to link yours to them_
 - https://peertube.video
 - https://tube.svnet.fr
 - https://video.atlanti.se
+- https://peertube.nsa.ovh
