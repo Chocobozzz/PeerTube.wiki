@@ -13,3 +13,4 @@ _if you want to link yours to them_
 - https://tube.p2p.legal
 - https://peertube.video
 - https://tube.svnet.fr
+- https://video.atlanti.se
