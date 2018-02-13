@@ -15,3 +15,4 @@ _if you want to link yours to them_
 - https://tube.svnet.fr
 - https://video.atlanti.se
 - https://peertube.nsa.ovh
+- https://peertube.darktech.org
