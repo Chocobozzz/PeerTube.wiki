@@ -1,0 +1,1 @@
+How to install PeerTube? is it robust anufe to set up a test install for http://visionon.tv as we have 1,000s of YT videos under CC licenses we would like to try it out with 
