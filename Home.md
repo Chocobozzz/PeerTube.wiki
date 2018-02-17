@@ -16,3 +16,4 @@ _if you want to link yours to them_
 - https://video.atlanti.se
 - https://peertube.nsa.ovh
 - https://peertube.darktech.org
+- https://videos.lecygnenoir.info : French Video games Let's Play
