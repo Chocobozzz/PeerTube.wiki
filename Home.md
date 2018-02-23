@@ -14,6 +14,6 @@ _if you want to link yours to them_
 - https://peertube.video 
 - https://tube.svnet.fr : a french [CHATONS](http://chatons.org/)
 - https://video.atlanti.se
-- https://peertube.nsa.ovh
+- https://peertube.nsa.ovh : NSA's instance (not the real nsa, don't worry lmao)
 - https://peertube.darktech.org
 - https://videos.lecygnenoir.info : French Video games Let's Play
