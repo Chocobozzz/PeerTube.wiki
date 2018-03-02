@@ -17,3 +17,4 @@ _if you want to link yours to them_
 - https://peertube.nsa.ovh : NSA's instance (not the real nsa, don't worry lmao)
 - https://peertube.darktech.org
 - https://videos.lecygnenoir.info : French Video games Let's Play
+- https://peertube.valvin.fr : a testing instance
