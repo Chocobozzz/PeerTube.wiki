@@ -7,7 +7,7 @@
 # Other PeerTube servers 
 _if you want to link yours to them_
 
-- https://video.hispagatos.org : a spanish anarchist/computer security oriented site
+- https://video.hispagatos.org : a spanish anarchist/hacking oriented site
 - https://peertube.drycat.fr : for testing purposes so far ; a french [CHATONS](http://chatons.org/)
 - https://video.tedomum.net : a french association providing online services
 - https://tube.p2p.legal : a french cooperative experimenting with p2p licences
