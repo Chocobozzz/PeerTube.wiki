@@ -1,8 +1,8 @@
 # External Interaction
 
-[Scripting video uploads with Python](https://git.drycat.fr/rigelk/Peeror/wiki)
-
-[Scripting automatic mirror of a YouTube channel/playlist](https://git.drycat.fr/rigelk/Peeror/wiki)
+- [Scripting video uploads (with Python)](https://git.drycat.fr/rigelk/Peeror/wiki)
+- [Scripting automatic mirror of a YouTube channel/playlist to PeerTube](https://git.drycat.fr/rigelk/Peeror/wiki)
+- [Scripting video uploads to PeerTube and YouTube at the same time (with Python)](https://git.lecygnenoir.info/LecygneNoir/ptyt_upload)
 
 # Other PeerTube servers 
 _if you want to link yours to them_
