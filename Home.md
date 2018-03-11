@@ -18,3 +18,4 @@ _if you want to link yours to them_
 - https://peertube.darktech.org
 - https://videos.lecygnenoir.info : French Video games Let's Play
 - https://peertube.valvin.fr : a testing instance
+- https://troll.tv : test instance
