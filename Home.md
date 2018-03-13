@@ -19,4 +19,4 @@ _if you want to link yours to them_
 - https://videos.lecygnenoir.info : French Video games Let's Play
 - https://peertube.valvin.fr : a testing instance
 - https://troll.tv : test instance
-- https://peertube.dav.li : On invitation, test instance
+- https://peertube.dav.li : Test instance, on invitation, mainly for videomakers' feedbacks
