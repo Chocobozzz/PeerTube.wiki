@@ -20,3 +20,4 @@ _if you want to link yours to them_
 - https://peertube.valvin.fr : a testing instance
 - https://troll.tv : test instance
 - https://peertube.dav.li : Test instance, on invitation, mainly for videomakers' feedbacks (see [original post](https://mastodon.xyz/@David/99674012499321044))
+- https://video.colibris-outilslibres.org : French videos from an ecological NGO called Colibris 
