@@ -4,4 +4,4 @@ We made the choice to support only one web server officially (Nginx), so that we
 
 # Apache2/httpd
 
-- [rigelk's config](https://gist.github.com/rigelk/07a0b8963fa4fc1ad756374c28479bc7) (vhost + modern security config, WEBSOCKET NOT WORKING)
+- [rigelk's config](https://gist.github.com/rigelk/07a0b8963fa4fc1ad756374c28479bc7) (vhost + modern security config)
