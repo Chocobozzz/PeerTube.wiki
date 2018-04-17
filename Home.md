@@ -5,6 +5,8 @@
 - [Scripting automatic mirror of a YouTube channel/playlist to PeerTube (with Python)](https://git.drycat.fr/rigelk/Peeror/wiki)
 - [Scripting video uploads to PeerTube and YouTube at the same time (with Python)](https://git.lecygnenoir.info/LecygneNoir/prismedia)
 
+The API is also documented via OpenAPI. You can have a look at [the quickstart](https://github.com/Chocobozzz/PeerTube/blob/develop/support/doc/api/quickstart.md).
+
 # Other PeerTube servers 
 _if you want to link yours to them_
 
