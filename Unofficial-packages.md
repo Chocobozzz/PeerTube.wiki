@@ -1,5 +1,5 @@
 There are a few unofficial community packages for different distributions.  
-These are not officially supported by PeerTube, so use at your own risk, and don't open issues concerning them but rather contact their respective maintainers directly.
+While their maintainers are often close to the community, these are not officially supported by PeerTube. So use at your own risk, and don't open issues concerning them but rather contact their respective maintainers directly.
 
 ### Archlinux
 
