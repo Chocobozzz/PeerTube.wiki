@@ -1,4 +1,4 @@
-# A omplementary information
+# A complementary information
 
 :information_source: we're going to start with a working jail, with network up and access to pkg archive.
 
