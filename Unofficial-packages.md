@@ -8,3 +8,7 @@ https://aur.archlinux.org/packages/peertube/
 ### CentOS / Fedora
 
 https://copr.fedorainfracloud.org/coprs/daftaupe/peertube/
+
+### Debian
+
+https://purr.rigelk.eu/lang/en/docs/install/#debian-beta
