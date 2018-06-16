@@ -10,3 +10,9 @@ The API is also documented via OpenAPI. You can have a look at [the quickstart](
 # Other PeerTube servers
 
 There is now a dynamic list at [instances.peertu.be](https://instances.peertu.be/instances), maintained by [@Chocobozzz](https://github.com/Chocobozzz). It is not playing any role in the federation process at the moment, but it's a nice aid if you want to discover instances or be discovered.
+
+# Other Documentations
+
+[Complementary aid](https://peertube.frama.wiki/)
+
+[User documentation :fr:](https://mypads.framapad.org/mypads/?/mypads/group/dane-8igx75o/pad/view/documentation-utilisateurs-peertube-pn4bhb7kr)
