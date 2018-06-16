@@ -13,6 +13,8 @@ There is now a dynamic list at [instances.peertu.be](https://instances.peertu.be
 
 # Other Documentations
 
-[Complementary aid](https://peertube.frama.wiki/)
+[Complementary aid (ongoing work, official)](https://peertube.frama.wiki/)
+
+[Admin documentation :gb:](https://purr.rigelk.eu/lang/en/docs/)
 
 [User documentation :fr:](https://mypads.framapad.org/mypads/?/mypads/group/dane-8igx75o/pad/view/documentation-utilisateurs-peertube-pn4bhb7kr)
