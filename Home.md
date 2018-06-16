@@ -13,7 +13,7 @@ There is now a dynamic list at [instances.peertu.be](https://instances.peertu.be
 
 # Other Documentations
 
-[Complementary aid (ongoing work, official)](https://peertube.frama.wiki/)
+[Complementary aid (ongoing work)](https://peertube.frama.wiki/)
 
 [Admin documentation :gb:](https://purr.rigelk.eu/lang/en/docs/)
 
