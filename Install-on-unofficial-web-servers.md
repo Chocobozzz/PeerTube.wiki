@@ -5,3 +5,7 @@ We made the choice to support only one web server officially (Nginx), so that we
 # Apache2/httpd
 
 - [rigelk's config](https://gist.github.com/rigelk/07a0b8963fa4fc1ad756374c28479bc7) (vhost + modern security config)
+
+# Traefik
+
+Official support has landed! It should be included in `support/docker/production/config/traefik.toml`
