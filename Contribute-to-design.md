@@ -18,8 +18,6 @@ Thank you for your interest in contributing to PeerTube's design. Our team is bu
     - [Sketch](#sketch)
     - [Adobe XD](#adobe-xd)
 - [Organization](#organization)
-  - [Naming](#naming)
-  - [Files and folders](#files-and-folders)
   - [Pages and artboards](#pages-and-artboards)
 - [Git](#git)
   - [Commits](#commits)
