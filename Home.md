@@ -12,6 +12,10 @@ The API is also documented via OpenAPI. You can have a look at [the quickstart](
 
 There is now a dynamic list at [instances.peertu.be](https://instances.peertu.be/instances), maintained by [@Chocobozzz](https://github.com/Chocobozzz). It is not playing any role in the federation process at the moment, but it's a nice aid if you want to discover instances or be discovered.
 
+If you want to follow them automatically as they come, using this [script from Skid](https://github.com/Chocobozzz/PeerTube/issues/406#issuecomment-397452809).
+
+You can do a cron like `*/10 * * * * /opt/peertube-autofollow.sh >/dev/null 2>&1` to automate its update.
+
 # Other Documentations
 
 We are in the process of merging the following documentations:
