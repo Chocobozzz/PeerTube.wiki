@@ -11,6 +11,6 @@ https://copr.fedorainfracloud.org/coprs/daftaupe/peertube/
 
 ### Debian
 
-https://purr.rigelk.eu/lang/en/docs/install/#debian-beta
+.deb: https://purr.rigelk.eu/lang/en/docs/install/#debian-beta
 
-https://gitlab.nomagic.fr/popi/peertube-install-no-certbot
+Ansible following official installation procedure (on stretch): https://gitlab.nomagic.fr/popi/peertube-install-no-certbot
