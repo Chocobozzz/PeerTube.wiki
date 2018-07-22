@@ -12,3 +12,5 @@ https://copr.fedorainfracloud.org/coprs/daftaupe/peertube/
 ### Debian
 
 https://purr.rigelk.eu/lang/en/docs/install/#debian-beta
+
+https://gitlab.nomagic.fr/popi/peertube-install-no-certbot
