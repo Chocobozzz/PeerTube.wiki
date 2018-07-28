@@ -2,8 +2,9 @@
 
 :information_source: we're going to start with a working jail, with network up and access to pkg archive.
 
-
 :information_source: if you have a poudriere, __DON'T USE IT__. It's better to use pre-compiled package in this case.
+
+There is also a tutorial (in french) about how to migrate PostgreSQL to its own jail: https://adminblog.foucry.net//Migrate-postgreSQLDB-Peertube-in-jail/
 
 ## Read and apply the dependencies instructions.
 
