@@ -1,6 +1,6 @@
 ## Browser addons
 
-- Firefox addon that searches for a corresponding video on `peertube.video` (fixed endpoint for now): [peertubeify](https://addons.mozilla.org/en-US/firefox/addon/peertubeify/)
+- Firefox addon that searches for a corresponding video by title (by default with the limited set of `http://framatube.org/` but you can set it to another instance with a broader view of the federated network easily): [peertubeify](https://addons.mozilla.org/en-US/firefox/addon/peertubeify/)
 
 ## System apps
 
