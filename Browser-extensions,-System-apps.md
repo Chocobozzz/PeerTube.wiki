@@ -1,6 +1,6 @@
 ## Browser addons
 
-- Firefox addon that searches for a corresponding video by title (by default with the limited set of `http://framatube.org/` but you can set it to another instance with a broader view of the federated network easily): [peertubeify](https://addons.mozilla.org/en-US/firefox/addon/peertubeify/)
+- [Peertubeify](https://gitlab.com/Ealhad/peertubeify): Browser addon to show if a YouTube video exists on PeerTube (by default, it uses [peertube.social](https://peertube.social) to perform the search, but you can change it easily). Available for [Firefox](https://addons.mozilla.org/en-US/firefox/addon/peertubeify/) and on the [Chrome web store](https://chrome.google.com/webstore/detail/peertubeify/gegmikcnabpilimgelhabaledkcikdab)
 
 ## System apps
 
