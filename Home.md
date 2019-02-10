@@ -28,6 +28,4 @@ You can do a cron like `*/10 * * * * /opt/peertube-autofollow.py >/dev/null 2>&1
 
 # Other Documentations
 
-We are in the process of merging documentations. Please bear with us, something nice is gonna come out of this, but for now please refer to the README.
-
-[User documentation :fr:](https://mypads.framapad.org/mypads/?/mypads/group/dane-8igx75o/pad/view/documentation-utilisateurs-peertube-pn4bhb7kr)
+The main documentation is now on http://docs.joinpeertube.org/
