@@ -10,7 +10,7 @@
 The API is also [documented via OpenAPI](https://docs.joinpeertube.org/api.html).
 
 # Discover other PeerTube servers
-There is now a dynamic list at [instances.peertu.be](https://instances.peertu.be/instances), maintained by [@Chocobozzz](https://github.com/Chocobozzz). It is not playing any role in the federation process at the moment, but it's a nice aid if you want to discover instances or be discovered.
+There is now a dynamic list at [instances.joinpeertube.org](https://instances.joinpeertube.org/instances), maintained by [@Chocobozzz](https://github.com/Chocobozzz). It is not playing any role in the federation process at the moment, but it's a nice aid if you want to discover instances or be discovered.
 
 <details>
   <summary>other options we strongly advise against using</summary>
